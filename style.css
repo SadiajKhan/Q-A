@@ -1,0 +1,40 @@
+ .timer{
+    border: 2px solid black;
+    width: 70px;
+    padding: 10px;
+    margin: auto;
+
+}
+.heading{
+    font-size: 30px;
+    margin-top: 50px;
+    text-align: center;
+    text-decoration: underline;
+}
+body {
+  font-family: 'Times New Roman', Times, serif;
+}
+.main {
+ text-align: center;
+  width: 50%;
+  margin: 70px auto;
+  border: 2px solid black;
+  padding: 30px;
+  border-radius: 15px;
+  color: black;
+}
+#time {
+  font-weight: bold;
+  background-color: white;
+  color: black;
+
+}
+#content {
+  margin-top: 20px;
+}
+#button{
+    padding: 15px;
+    border: 2px solid black;
+    background-color: white;
+    font-weight: bold; 
+} 
